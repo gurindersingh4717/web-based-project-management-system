@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Student Dashboard</h2>
+
+    <form onsubmit="submitProject(event)">
+        <input type="text" id="projectTitle" placeholder="Project Title" required>
+        <textarea id="projectDesc" placeholder="Project Description" required></textarea>
+        <button type="submit">Submit Project</button>
+    </form>
+
+    <h3>Your Project Status</h3>
+    <div id="statusBox"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
